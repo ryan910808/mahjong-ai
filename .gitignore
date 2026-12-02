@@ -1,0 +1,42 @@
+# ===== Android platform-tools（Google 的 adb 工具，不屬於這個專案）=====
+*.exe
+*.dll
+mke2fs.conf
+NOTICE.txt
+source.properties
+
+# ===== 整個資料夾的備份（之後由 Git 取代）=====
+/platform-tools/
+/platform-tools - 複製/
+/platform-tools - 複製 (2)/
+
+# ===== Python 自動產生 / 環境 =====
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ===== 實戰紀錄、截圖、壓縮檔 =====
+logs/
+frames/
+tiles_raw/
+*.png
+*.jpg
+*.zip
+*.prev
+
+# ===== 從遊戲畫面擷取的範本（遊戲素材，不公開）=====
+templates/
+ui/
+digits/
+settle_templates.npz
+
+# ===== 本機調參輸出 =====
+champion_candidate.json
+autotune_log.jsonl
+
+# ===== 模擬器的大檔（只保留成績報告用的模型）=====
+simulator/*.npz
+simulator/*.npy
+simulator/*.pt
+!simulator/best_v3.pt
